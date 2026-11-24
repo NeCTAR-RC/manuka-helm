@@ -7,12 +7,12 @@ dependencies:
   version: 1.4.0
 - name: mariadb
   repository: oci://registry-1.docker.io/bitnamicharts
-  version: 28.1.6
+  version: 28.1.9
 - name: rabbitmq
   repository: oci://registry-1.docker.io/bitnamicharts
   version: 16.0.14
 - name: memcached
   repository: oci://registry-1.docker.io/bitnamicharts
-  version: 8.8.7
-digest: sha256:612a58e4b1ab7d46563b6147c5c5d61440c595a168b8db4e1c71f6f5b5c5697e
-generated: "2026-11-04T17:24:52.889424987Z"
+  version: 8.8.8
+digest: sha256:fa000e51a775ed1bb36d54d1ce93ac744be1116bda85b35823deca6394d55fb6
+generated: "2026-11-24T17:24:01.886758404Z"
