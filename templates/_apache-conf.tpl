@@ -20,6 +20,13 @@ ServerTokens Prod
         ShibRequestSetting forceAuthn true
     </Location>
     {{- end }}
+    # Start the Shibboleth login for linking at the discovery service of
+    # the federation that brokered the user's OpenID Connect login.
+    {{- range $federation, $initiator := .Values.apache.link_session_initiators }}
+    <Location /login/link/{{ $federation }} >
+        ShibRequestSetting requireSessionWith {{ $initiator }}
+    </Location>
+    {{- end }}
 </IfModule>
 {{- end }}
 

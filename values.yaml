@@ -160,6 +160,15 @@ apache:
   # Require a fresh institutional login, rather than an existing
   # Shibboleth session, to link an OpenID Connect login to an account.
   link_force_authn: true
+  # The Shibboleth SessionInitiator (by id, from the shibd chart) that
+  # logs a user in to link an existing account, keyed by the alias of
+  # the Keycloak identity provider that brokered their OpenID Connect
+  # login (the federation claim). Manuka sends the user to
+  # /login/link/<alias>/. An alias not listed here gets the default
+  # initiator, which is the AAF discovery service.
+  link_session_initiators:
+    aaf: DS-AAF
+    tuakiri: DS-Tuakiri
 
 
 imagePullSecrets: []
