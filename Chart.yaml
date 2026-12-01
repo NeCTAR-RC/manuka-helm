@@ -2,8 +2,8 @@ apiVersion: v2
 name: manuka
 description: A Helm chart for manuka
 type: application
-version: 5.0.5
-appVersion: 4.0.4
+version: 5.0.6
+appVersion: 4.0.5
 sources:
 - https://github.com/NeCTAR-RC/manuka-helm.git
 dependencies:
